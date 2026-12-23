@@ -1,0 +1,952 @@
+{
+  "data": [
+    {
+      "tld": "dz",
+      "unicode": "dz",
+      "script": "latin",
+      "country": {
+        "code": "DZ",
+        "en": "Algeria",
+        "ar": "الجزائر"
+      },
+      "other_script": {
+        "tld": "xn--lgbbat1ad8j",
+        "unicode": "الجزائر"
+      },
+      "registry": "CERIST",
+      "website": "http://www.nic.dz",
+      "whois_server": "whois.nic.dz",
+      "rdap_url": null,
+      "name_servers": 6,
+      "name_servers_with_ipv6": 5,
+      "dnssec": {
+        "signed": true,
+        "validates": true
+      },
+      "iana_updated": "2025-10-10",
+      "url": "https://arabyhost.com/api/v1/arab-domains/dz.json"
+    },
+    {
+      "tld": "xn--lgbbat1ad8j",
+      "unicode": "الجزائر",
+      "script": "arabic",
+      "country": {
+        "code": "DZ",
+        "en": "Algeria",
+        "ar": "الجزائر"
+      },
+      "other_script": {
+        "tld": "dz",
+        "unicode": "dz"
+      },
+      "registry": "CERIST",
+      "website": "http://www.nic.dz",
+      "whois_server": "whois.nic.dz",
+      "rdap_url": null,
+      "name_servers": 2,
+      "name_servers_with_ipv6": 0,
+      "dnssec": {
+        "signed": false,
+        "validates": null
+      },
+      "iana_updated": "2026-08-05",
+      "url": "https://arabyhost.com/api/v1/arab-domains/xn--lgbbat1ad8j.json"
+    },
+    {
+      "tld": "bh",
+      "unicode": "bh",
+      "script": "latin",
+      "country": {
+        "code": "BH",
+        "en": "Bahrain",
+        "ar": "البحرين"
+      },
+      "other_script": {
+        "tld": "xn--mgbcpq6gpa1a",
+        "unicode": "البحرين"
+      },
+      "registry": "Telecommunications Regulatory Authority (TRA)",
+      "website": "https://register.bh",
+      "whois_server": "whois.bhregistry.bh",
+      "rdap_url": "https://rdap.bhregistry.bh/rdap/",
+      "name_servers": 4,
+      "name_servers_with_ipv6": 4,
+      "dnssec": {
+        "signed": true,
+        "validates": true
+      },
+      "iana_updated": "2026-09-28",
+      "url": "https://arabyhost.com/api/v1/arab-domains/bh.json"
+    },
+    {
+      "tld": "xn--mgbcpq6gpa1a",
+      "unicode": "البحرين",
+      "script": "arabic",
+      "country": {
+        "code": "BH",
+        "en": "Bahrain",
+        "ar": "البحرين"
+      },
+      "other_script": {
+        "tld": "bh",
+        "unicode": "bh"
+      },
+      "registry": "Telecommunications Regulatory Authority (TRA)",
+      "website": "https://register.bh",
+      "whois_server": "whois.bhregistry.bh",
+      "rdap_url": "https://rdap.bhregistry.bh/rdap/",
+      "name_servers": 4,
+      "name_servers_with_ipv6": 4,
+      "dnssec": {
+        "signed": true,
+        "validates": true
+      },
+      "iana_updated": "2026-09-28",
+      "url": "https://arabyhost.com/api/v1/arab-domains/xn--mgbcpq6gpa1a.json"
+    },
+    {
+      "tld": "km",
+      "unicode": "km",
+      "script": "latin",
+      "country": {
+        "code": "KM",
+        "en": "Comoros",
+        "ar": "جزر القمر"
+      },
+      "other_script": null,
+      "registry": "Comores Telecom",
+      "website": "http://www.domaine.km/",
+      "whois_server": null,
+      "rdap_url": null,
+      "name_servers": 3,
+      "name_servers_with_ipv6": 1,
+      "dnssec": {
+        "signed": false,
+        "validates": null
+      },
+      "iana_updated": "2020-06-01",
+      "url": "https://arabyhost.com/api/v1/arab-domains/km.json"
+    },
+    {
+      "tld": "dj",
+      "unicode": "dj",
+      "script": "latin",
+      "country": {
+        "code": "DJ",
+        "en": "Djibouti",
+        "ar": "جيبوتي"
+      },
+      "other_script": null,
+      "registry": "Djibouti Telecom S.A",
+      "website": "http://www.nic.dj",
+      "whois_server": null,
+      "rdap_url": null,
+      "name_servers": 3,
+      "name_servers_with_ipv6": 0,
+      "dnssec": {
+        "signed": true,
+        "validates": true
+      },
+      "iana_updated": "2026-09-10",
+      "url": "https://arabyhost.com/api/v1/arab-domains/dj.json"
+    },
+    {
+      "tld": "eg",
+      "unicode": "eg",
+      "script": "latin",
+      "country": {
+        "code": "EG",
+        "en": "Egypt",
+        "ar": "مصر"
+      },
+      "other_script": {
+        "tld": "xn--wgbh1c",
+        "unicode": "مصر"
+      },
+      "registry": "Egyptian Universities Network (EUN), Supreme Council of Universities",
+      "website": "http://www.egregistry.eg/",
+      "whois_server": null,
+      "rdap_url": null,
+      "name_servers": 3,
+      "name_servers_with_ipv6": 2,
+      "dnssec": {
+        "signed": false,
+        "validates": null
+      },
+      "iana_updated": "2026-08-04",
+      "url": "https://arabyhost.com/api/v1/arab-domains/eg.json"
+    },
+    {
+      "tld": "xn--wgbh1c",
+      "unicode": "مصر",
+      "script": "arabic",
+      "country": {
+        "code": "EG",
+        "en": "Egypt",
+        "ar": "مصر"
+      },
+      "other_script": {
+        "tld": "eg",
+        "unicode": "eg"
+      },
+      "registry": "National Telecommunication Regulatory Authority - NTRA",
+      "website": null,
+      "whois_server": null,
+      "rdap_url": null,
+      "name_servers": 4,
+      "name_servers_with_ipv6": 0,
+      "dnssec": {
+        "signed": true,
+        "validates": true
+      },
+      "iana_updated": "2023-07-25",
+      "url": "https://arabyhost.com/api/v1/arab-domains/xn--wgbh1c.json"
+    },
+    {
+      "tld": "iq",
+      "unicode": "iq",
+      "script": "latin",
+      "country": {
+        "code": "IQ",
+        "en": "Iraq",
+        "ar": "العراق"
+      },
+      "other_script": {
+        "tld": "xn--mgbtx2b",
+        "unicode": "عراق"
+      },
+      "registry": "Communications and Media Commission (CMC)",
+      "website": "https://registrar.cmc.iq",
+      "whois_server": "whois.cmc.iq",
+      "rdap_url": null,
+      "name_servers": 4,
+      "name_servers_with_ipv6": 3,
+      "dnssec": {
+        "signed": false,
+        "validates": null
+      },
+      "iana_updated": "2023-12-18",
+      "url": "https://arabyhost.com/api/v1/arab-domains/iq.json"
+    },
+    {
+      "tld": "xn--mgbtx2b",
+      "unicode": "عراق",
+      "script": "arabic",
+      "country": {
+        "code": "IQ",
+        "en": "Iraq",
+        "ar": "العراق"
+      },
+      "other_script": {
+        "tld": "iq",
+        "unicode": "iq"
+      },
+      "registry": "Communications and Media Commission (CMC)",
+      "website": "http://www.cmc.iq/en/iq.html",
+      "whois_server": "whois.cmc.iq",
+      "rdap_url": null,
+      "name_servers": 4,
+      "name_servers_with_ipv6": 3,
+      "dnssec": {
+        "signed": false,
+        "validates": null
+      },
+      "iana_updated": "2023-12-18",
+      "url": "https://arabyhost.com/api/v1/arab-domains/xn--mgbtx2b.json"
+    },
+    {
+      "tld": "jo",
+      "unicode": "jo",
+      "script": "latin",
+      "country": {
+        "code": "JO",
+        "en": "Jordan",
+        "ar": "الأردن"
+      },
+      "other_script": {
+        "tld": "xn--mgbayh7gpa",
+        "unicode": "الاردن"
+      },
+      "registry": "Ministry of Digital Economy and Entrepreneurship (MoDEE)",
+      "website": "https://www.dns.jo",
+      "whois_server": "whois.nic.net.jo",
+      "rdap_url": null,
+      "name_servers": 6,
+      "name_servers_with_ipv6": 6,
+      "dnssec": {
+        "signed": false,
+        "validates": null
+      },
+      "iana_updated": "2026-08-17",
+      "url": "https://arabyhost.com/api/v1/arab-domains/jo.json"
+    },
+    {
+      "tld": "xn--mgbayh7gpa",
+      "unicode": "الاردن",
+      "script": "arabic",
+      "country": {
+        "code": "JO",
+        "en": "Jordan",
+        "ar": "الأردن"
+      },
+      "other_script": {
+        "tld": "jo",
+        "unicode": "jo"
+      },
+      "registry": "Ministry of Digital Economy and Entrepreneurship (MoDEE)",
+      "website": "https://dns.jo/",
+      "whois_server": null,
+      "rdap_url": null,
+      "name_servers": 5,
+      "name_servers_with_ipv6": 5,
+      "dnssec": {
+        "signed": true,
+        "validates": false
+      },
+      "iana_updated": "2026-02-05",
+      "url": "https://arabyhost.com/api/v1/arab-domains/xn--mgbayh7gpa.json"
+    },
+    {
+      "tld": "kw",
+      "unicode": "kw",
+      "script": "latin",
+      "country": {
+        "code": "KW",
+        "en": "Kuwait",
+        "ar": "الكويت"
+      },
+      "other_script": null,
+      "registry": "Communications and Information Technology Regulatory Authority",
+      "website": "http://www.nic.kw",
+      "whois_server": null,
+      "rdap_url": null,
+      "name_servers": 5,
+      "name_servers_with_ipv6": 3,
+      "dnssec": {
+        "signed": true,
+        "validates": true
+      },
+      "iana_updated": "2024-10-30",
+      "url": "https://arabyhost.com/api/v1/arab-domains/kw.json"
+    },
+    {
+      "tld": "lb",
+      "unicode": "lb",
+      "script": "latin",
+      "country": {
+        "code": "LB",
+        "en": "Lebanon",
+        "ar": "لبنان"
+      },
+      "other_script": null,
+      "registry": "Internet Society Lebanon",
+      "website": "https://www.lbdr.org.lb",
+      "whois_server": "whois.lbdr.org.lb",
+      "rdap_url": "https://rdap.lbdr.org.lb",
+      "name_servers": 9,
+      "name_servers_with_ipv6": 9,
+      "dnssec": {
+        "signed": true,
+        "validates": true
+      },
+      "iana_updated": "2024-02-26",
+      "url": "https://arabyhost.com/api/v1/arab-domains/lb.json"
+    },
+    {
+      "tld": "ly",
+      "unicode": "ly",
+      "script": "latin",
+      "country": {
+        "code": "LY",
+        "en": "Libya",
+        "ar": "ليبيا"
+      },
+      "other_script": null,
+      "registry": "General Authority of Communications and Informatics (GACI)",
+      "website": "https://wsm.ltt.ly/",
+      "whois_server": "whois.nic.ly",
+      "rdap_url": "https://rdap.nic.ly",
+      "name_servers": 5,
+      "name_servers_with_ipv6": 3,
+      "dnssec": {
+        "signed": true,
+        "validates": true
+      },
+      "iana_updated": "2025-11-01",
+      "url": "https://arabyhost.com/api/v1/arab-domains/ly.json"
+    },
+    {
+      "tld": "mr",
+      "unicode": "mr",
+      "script": "latin",
+      "country": {
+        "code": "MR",
+        "en": "Mauritania",
+        "ar": "موريتانيا"
+      },
+      "other_script": {
+        "tld": "xn--mgbah1a3hjkrd",
+        "unicode": "موريتانيا"
+      },
+      "registry": "Université de Nouakchott Al Aasriya",
+      "website": "http://www.nic.mr",
+      "whois_server": "whois.nic.mr",
+      "rdap_url": null,
+      "name_servers": 5,
+      "name_servers_with_ipv6": 3,
+      "dnssec": {
+        "signed": true,
+        "validates": true
+      },
+      "iana_updated": "2021-06-04",
+      "url": "https://arabyhost.com/api/v1/arab-domains/mr.json"
+    },
+    {
+      "tld": "xn--mgbah1a3hjkrd",
+      "unicode": "موريتانيا",
+      "script": "arabic",
+      "country": {
+        "code": "MR",
+        "en": "Mauritania",
+        "ar": "موريتانيا"
+      },
+      "other_script": {
+        "tld": "mr",
+        "unicode": "mr"
+      },
+      "registry": "Université de Nouakchott Al Aasriya",
+      "website": "http://www.nic.mr",
+      "whois_server": "whois.nic.mr",
+      "rdap_url": null,
+      "name_servers": 5,
+      "name_servers_with_ipv6": 3,
+      "dnssec": {
+        "signed": true,
+        "validates": true
+      },
+      "iana_updated": "2023-03-07",
+      "url": "https://arabyhost.com/api/v1/arab-domains/xn--mgbah1a3hjkrd.json"
+    },
+    {
+      "tld": "ma",
+      "unicode": "ma",
+      "script": "latin",
+      "country": {
+        "code": "MA",
+        "en": "Morocco",
+        "ar": "المغرب"
+      },
+      "other_script": {
+        "tld": "xn--mgbc0a9azcg",
+        "unicode": "المغرب"
+      },
+      "registry": "Agence Nationale de Réglementation des Télécommunications (ANRT)",
+      "website": "http://www.registre.ma",
+      "whois_server": "whois.registre.ma",
+      "rdap_url": null,
+      "name_servers": 8,
+      "name_servers_with_ipv6": 6,
+      "dnssec": {
+        "signed": true,
+        "validates": true
+      },
+      "iana_updated": "2025-06-08",
+      "url": "https://arabyhost.com/api/v1/arab-domains/ma.json"
+    },
+    {
+      "tld": "xn--mgbc0a9azcg",
+      "unicode": "المغرب",
+      "script": "arabic",
+      "country": {
+        "code": "MA",
+        "en": "Morocco",
+        "ar": "المغرب"
+      },
+      "other_script": {
+        "tld": "ma",
+        "unicode": "ma"
+      },
+      "registry": "Agence Nationale de Réglementation des Télécommunications (ANRT)",
+      "website": "http://www.registre.ma",
+      "whois_server": null,
+      "rdap_url": null,
+      "name_servers": 7,
+      "name_servers_with_ipv6": 6,
+      "dnssec": {
+        "signed": false,
+        "validates": null
+      },
+      "iana_updated": "2023-03-07",
+      "url": "https://arabyhost.com/api/v1/arab-domains/xn--mgbc0a9azcg.json"
+    },
+    {
+      "tld": "om",
+      "unicode": "om",
+      "script": "latin",
+      "country": {
+        "code": "OM",
+        "en": "Oman",
+        "ar": "عُمان"
+      },
+      "other_script": {
+        "tld": "xn--mgb9awbf",
+        "unicode": "عمان"
+      },
+      "registry": "Telecommunications Regulatory Authority (TRA)",
+      "website": "http://www.registry.om/om/en/?page_id=197",
+      "whois_server": "whois.registry.om",
+      "rdap_url": null,
+      "name_servers": 6,
+      "name_servers_with_ipv6": 6,
+      "dnssec": {
+        "signed": false,
+        "validates": null
+      },
+      "iana_updated": "2017-11-21",
+      "url": "https://arabyhost.com/api/v1/arab-domains/om.json"
+    },
+    {
+      "tld": "xn--mgb9awbf",
+      "unicode": "عمان",
+      "script": "arabic",
+      "country": {
+        "code": "OM",
+        "en": "Oman",
+        "ar": "عُمان"
+      },
+      "other_script": {
+        "tld": "om",
+        "unicode": "om"
+      },
+      "registry": "Telecommunications Regulatory Authority (TRA)",
+      "website": "http://www.registry.om",
+      "whois_server": "whois.registry.om",
+      "rdap_url": null,
+      "name_servers": 6,
+      "name_servers_with_ipv6": 6,
+      "dnssec": {
+        "signed": false,
+        "validates": null
+      },
+      "iana_updated": "2023-03-07",
+      "url": "https://arabyhost.com/api/v1/arab-domains/xn--mgb9awbf.json"
+    },
+    {
+      "tld": "ps",
+      "unicode": "ps",
+      "script": "latin",
+      "country": {
+        "code": "PS",
+        "en": "Palestine",
+        "ar": "فلسطين"
+      },
+      "other_script": {
+        "tld": "xn--ygbi2ammx",
+        "unicode": "فلسطين"
+      },
+      "registry": "Ministry of Telecommunications & Information Technology, Government Computer Center",
+      "website": "http://www.pnina.ps",
+      "whois_server": null,
+      "rdap_url": null,
+      "name_servers": 6,
+      "name_servers_with_ipv6": 4,
+      "dnssec": {
+        "signed": false,
+        "validates": null
+      },
+      "iana_updated": "2026-09-08",
+      "url": "https://arabyhost.com/api/v1/arab-domains/ps.json"
+    },
+    {
+      "tld": "xn--ygbi2ammx",
+      "unicode": "فلسطين",
+      "script": "arabic",
+      "country": {
+        "code": "PS",
+        "en": "Palestine",
+        "ar": "فلسطين"
+      },
+      "other_script": {
+        "tld": "ps",
+        "unicode": "ps"
+      },
+      "registry": "Ministry of Telecom & Information Technology (MTIT)",
+      "website": "http://www.pnina.ps",
+      "whois_server": "whois.pnina.ps",
+      "rdap_url": null,
+      "name_servers": 7,
+      "name_servers_with_ipv6": 3,
+      "dnssec": {
+        "signed": false,
+        "validates": null
+      },
+      "iana_updated": "2026-08-05",
+      "url": "https://arabyhost.com/api/v1/arab-domains/xn--ygbi2ammx.json"
+    },
+    {
+      "tld": "qa",
+      "unicode": "qa",
+      "script": "latin",
+      "country": {
+        "code": "QA",
+        "en": "Qatar",
+        "ar": "قطر"
+      },
+      "other_script": {
+        "tld": "xn--wgbl6a",
+        "unicode": "قطر"
+      },
+      "registry": "Communications Regulatory Authority",
+      "website": "https://www.cra.gov.qa/",
+      "whois_server": "whois.registry.qa",
+      "rdap_url": null,
+      "name_servers": 9,
+      "name_servers_with_ipv6": 4,
+      "dnssec": {
+        "signed": false,
+        "validates": null
+      },
+      "iana_updated": "2022-02-07",
+      "url": "https://arabyhost.com/api/v1/arab-domains/qa.json"
+    },
+    {
+      "tld": "xn--wgbl6a",
+      "unicode": "قطر",
+      "script": "arabic",
+      "country": {
+        "code": "QA",
+        "en": "Qatar",
+        "ar": "قطر"
+      },
+      "other_script": {
+        "tld": "qa",
+        "unicode": "qa"
+      },
+      "registry": "Communications Regulatory Authority",
+      "website": "https://www.cra.gov.qa/",
+      "whois_server": "whois.registry.qa",
+      "rdap_url": null,
+      "name_servers": 9,
+      "name_servers_with_ipv6": 4,
+      "dnssec": {
+        "signed": false,
+        "validates": null
+      },
+      "iana_updated": "2023-03-07",
+      "url": "https://arabyhost.com/api/v1/arab-domains/xn--wgbl6a.json"
+    },
+    {
+      "tld": "sa",
+      "unicode": "sa",
+      "script": "latin",
+      "country": {
+        "code": "SA",
+        "en": "Saudi Arabia",
+        "ar": "السعودية"
+      },
+      "other_script": {
+        "tld": "xn--mgberp4a5d4ar",
+        "unicode": "السعودية"
+      },
+      "registry": "Communications, Space and Technology Commission",
+      "website": "http://www.nic.net.sa/",
+      "whois_server": "whois.nic.net.sa",
+      "rdap_url": null,
+      "name_servers": 10,
+      "name_servers_with_ipv6": 10,
+      "dnssec": {
+        "signed": true,
+        "validates": true
+      },
+      "iana_updated": "2026-10-13",
+      "url": "https://arabyhost.com/api/v1/arab-domains/sa.json"
+    },
+    {
+      "tld": "xn--mgberp4a5d4ar",
+      "unicode": "السعودية",
+      "script": "arabic",
+      "country": {
+        "code": "SA",
+        "en": "Saudi Arabia",
+        "ar": "السعودية"
+      },
+      "other_script": {
+        "tld": "sa",
+        "unicode": "sa"
+      },
+      "registry": "Communications, Space and Technology Commission",
+      "website": "http://www.nic.net.sa/",
+      "whois_server": "whois.nic.net.sa",
+      "rdap_url": null,
+      "name_servers": 10,
+      "name_servers_with_ipv6": 10,
+      "dnssec": {
+        "signed": true,
+        "validates": true
+      },
+      "iana_updated": "2026-02-18",
+      "url": "https://arabyhost.com/api/v1/arab-domains/xn--mgberp4a5d4ar.json"
+    },
+    {
+      "tld": "so",
+      "unicode": "so",
+      "script": "latin",
+      "country": {
+        "code": "SO",
+        "en": "Somalia",
+        "ar": "الصومال"
+      },
+      "other_script": null,
+      "registry": "Ministry of Post and Telecommunications",
+      "website": "http://www.nic.so/",
+      "whois_server": "whois.nic.so",
+      "rdap_url": null,
+      "name_servers": 2,
+      "name_servers_with_ipv6": 2,
+      "dnssec": {
+        "signed": false,
+        "validates": null
+      },
+      "iana_updated": "2016-04-18",
+      "url": "https://arabyhost.com/api/v1/arab-domains/so.json"
+    },
+    {
+      "tld": "sd",
+      "unicode": "sd",
+      "script": "latin",
+      "country": {
+        "code": "SD",
+        "en": "Sudan",
+        "ar": "السودان"
+      },
+      "other_script": {
+        "tld": "xn--mgbpl2fh",
+        "unicode": "سودان"
+      },
+      "registry": "Sudan Internet Society",
+      "website": "http://www.isoc.sd",
+      "whois_server": "whois.nic.sd",
+      "rdap_url": "https://rdap.nic.sd",
+      "name_servers": 7,
+      "name_servers_with_ipv6": 3,
+      "dnssec": {
+        "signed": false,
+        "validates": null
+      },
+      "iana_updated": "2026-08-05",
+      "url": "https://arabyhost.com/api/v1/arab-domains/sd.json"
+    },
+    {
+      "tld": "xn--mgbpl2fh",
+      "unicode": "سودان",
+      "script": "arabic",
+      "country": {
+        "code": "SD",
+        "en": "Sudan",
+        "ar": "السودان"
+      },
+      "other_script": {
+        "tld": "sd",
+        "unicode": "sd"
+      },
+      "registry": "Sudan Internet Society",
+      "website": "http://domains.sd",
+      "whois_server": null,
+      "rdap_url": null,
+      "name_servers": 2,
+      "name_servers_with_ipv6": 1,
+      "dnssec": {
+        "signed": false,
+        "validates": null
+      },
+      "iana_updated": "2023-03-07",
+      "url": "https://arabyhost.com/api/v1/arab-domains/xn--mgbpl2fh.json"
+    },
+    {
+      "tld": "sy",
+      "unicode": "sy",
+      "script": "latin",
+      "country": {
+        "code": "SY",
+        "en": "Syria",
+        "ar": "سوريا"
+      },
+      "other_script": {
+        "tld": "xn--ogbpf8fl",
+        "unicode": "سورية"
+      },
+      "registry": "National Authority for Information Technology Services (NAITS)",
+      "website": "http://tld.sy",
+      "whois_server": "whois.tld.sy",
+      "rdap_url": null,
+      "name_servers": 2,
+      "name_servers_with_ipv6": 1,
+      "dnssec": {
+        "signed": false,
+        "validates": null
+      },
+      "iana_updated": "2026-07-23",
+      "url": "https://arabyhost.com/api/v1/arab-domains/sy.json"
+    },
+    {
+      "tld": "xn--ogbpf8fl",
+      "unicode": "سورية",
+      "script": "arabic",
+      "country": {
+        "code": "SY",
+        "en": "Syria",
+        "ar": "سوريا"
+      },
+      "other_script": {
+        "tld": "sy",
+        "unicode": "sy"
+      },
+      "registry": "National Authority for Information Technology Services (NAITS)",
+      "website": "http://tld.sy",
+      "whois_server": "whois.tld.sy",
+      "rdap_url": null,
+      "name_servers": 2,
+      "name_servers_with_ipv6": 1,
+      "dnssec": {
+        "signed": false,
+        "validates": null
+      },
+      "iana_updated": "2026-07-23",
+      "url": "https://arabyhost.com/api/v1/arab-domains/xn--ogbpf8fl.json"
+    },
+    {
+      "tld": "tn",
+      "unicode": "tn",
+      "script": "latin",
+      "country": {
+        "code": "TN",
+        "en": "Tunisia",
+        "ar": "تونس"
+      },
+      "other_script": {
+        "tld": "xn--pgbs0dh",
+        "unicode": "تونس"
+      },
+      "registry": "Agence Tunisienne d'Internet",
+      "website": "http://whois.ati.tn",
+      "whois_server": "whois.ati.tn",
+      "rdap_url": null,
+      "name_servers": 6,
+      "name_servers_with_ipv6": 6,
+      "dnssec": {
+        "signed": true,
+        "validates": true
+      },
+      "iana_updated": "2024-08-16",
+      "url": "https://arabyhost.com/api/v1/arab-domains/tn.json"
+    },
+    {
+      "tld": "xn--pgbs0dh",
+      "unicode": "تونس",
+      "script": "arabic",
+      "country": {
+        "code": "TN",
+        "en": "Tunisia",
+        "ar": "تونس"
+      },
+      "other_script": {
+        "tld": "tn",
+        "unicode": "tn"
+      },
+      "registry": "Agence Tunisienne d'Internet",
+      "website": "http://www.ati.tn",
+      "whois_server": "whois.ati.tn",
+      "rdap_url": null,
+      "name_servers": 6,
+      "name_servers_with_ipv6": 6,
+      "dnssec": {
+        "signed": true,
+        "validates": true
+      },
+      "iana_updated": "2023-03-07",
+      "url": "https://arabyhost.com/api/v1/arab-domains/xn--pgbs0dh.json"
+    },
+    {
+      "tld": "ae",
+      "unicode": "ae",
+      "script": "latin",
+      "country": {
+        "code": "AE",
+        "en": "United Arab Emirates",
+        "ar": "الإمارات"
+      },
+      "other_script": {
+        "tld": "xn--mgbaam7a8h",
+        "unicode": "امارات"
+      },
+      "registry": "Telecommunications and Digital Government Regulatory Authority (TDRA)",
+      "website": "http://aeda.ae/",
+      "whois_server": "whois.aeda.net.ae",
+      "rdap_url": null,
+      "name_servers": 4,
+      "name_servers_with_ipv6": 4,
+      "dnssec": {
+        "signed": false,
+        "validates": null
+      },
+      "iana_updated": "2021-10-19",
+      "url": "https://arabyhost.com/api/v1/arab-domains/ae.json"
+    },
+    {
+      "tld": "xn--mgbaam7a8h",
+      "unicode": "امارات",
+      "script": "arabic",
+      "country": {
+        "code": "AE",
+        "en": "United Arab Emirates",
+        "ar": "الإمارات"
+      },
+      "other_script": {
+        "tld": "ae",
+        "unicode": "ae"
+      },
+      "registry": "Telecommunications and Digital Government Regulatory Authority (TDRA)",
+      "website": "http://aeda.ae/",
+      "whois_server": "whois.aeda.net.ae",
+      "rdap_url": null,
+      "name_servers": 3,
+      "name_servers_with_ipv6": 3,
+      "dnssec": {
+        "signed": false,
+        "validates": null
+      },
+      "iana_updated": "2026-08-05",
+      "url": "https://arabyhost.com/api/v1/arab-domains/xn--mgbaam7a8h.json"
+    },
+    {
+      "tld": "ye",
+      "unicode": "ye",
+      "script": "latin",
+      "country": {
+        "code": "YE",
+        "en": "Yemen",
+        "ar": "اليمن"
+      },
+      "other_script": null,
+      "registry": "TeleYemen",
+      "website": null,
+      "whois_server": "whois.y.net.ye",
+      "rdap_url": "https://rdap.y.net.ye/",
+      "name_servers": 5,
+      "name_servers_with_ipv6": 5,
+      "dnssec": {
+        "signed": false,
+        "validates": null
+      },
+      "iana_updated": "2025-03-16",
+      "url": "https://arabyhost.com/api/v1/arab-domains/ye.json"
+    }
+  ],
+  "meta": {
+    "count": 37,
+    "checked_on": "2026-12-22",
+    "source": "IANA root zone database and DNS",
+    "license": "CC BY 4.0, credit ArabyHost",
+    "documentation": "https://arabyhost.com/en/arab-domains-api/"
+  }
+}

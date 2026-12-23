@@ -1,0 +1,30 @@
+{
+  "name": "domain_names",
+  "abstract": "Domain names in every alphabet: Punycode, checks, and the domain in a link or an email address",
+  "description": "Turns names such as مثال.com into the form that DNS keeps, xn--mgbh0fb.com, and back. Finds the domain in an address, a link or an email address, says what is wrong with a name, and knows the endings of the 22 Arab countries. SQL and PL/pgSQL only. The functions are immutable, so indexes, generated columns and checks can use them.",
+  "version": "1.0.0",
+  "maintainer": "ArabyHost <support@arabyhost.com>",
+  "license": "mit",
+  "provides": {
+    "domain_names": {
+      "abstract": "Domain names in every alphabet",
+      "file": "sql/domain_names--1.0.0.sql",
+      "docfile": "doc/domain_names.md",
+      "version": "1.0.0"
+    }
+  },
+  "prereqs": { "runtime": { "requires": { "PostgreSQL": "14.0.0", "plpgsql": 0 } } },
+  "resources": {
+    "homepage": "https://arabyhost.com/en/tools/punycode-converter/",
+    "bugtracker": { "web": "https://github.com/arabyhost/pg-domain-names/issues" },
+    "repository": {
+      "url": "https://github.com/arabyhost/pg-domain-names.git",
+      "web": "https://github.com/arabyhost/pg-domain-names",
+      "type": "git"
+    }
+  },
+  "generated_by": "ArabyHost",
+  "release_status": "stable",
+  "tags": ["domain", "domain name", "idn", "punycode", "dns", "url", "email", "arabic"],
+  "meta-spec": { "version": "1.0.0", "url": "https://pgxn.org/meta/spec.txt" }
+}

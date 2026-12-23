@@ -1,0 +1,5 @@
+comment = 'Domain names in every alphabet: Punycode, checks, and the domain in a link or an email address'
+default_version = '1.0.0'
+encoding = 'UTF8'
+relocatable = false
+superuser = false
