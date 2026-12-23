@@ -1,3 +1,4 @@
+\pset format unaligned
 CREATE EXTENSION domain_names;
 -- The domain in what people write
 SELECT domain_from('https://www.Example.com:443/a?b') AS link, domain_from('sales@example.co.uk') AS email,
@@ -5,11 +6,11 @@ SELECT domain_from('https://www.Example.com:443/a?b') AS link, domain_from('sale
 -- The two ways to write a name
 SELECT domain_ascii('مثال.مصر'), domain_unicode('xn--mgbh0fb.xn--wgbh1c') = 'مثال.مصر' AS back;
 SELECT domain_ascii('BÜCHER.de') AS german, domain_ascii('例え。JP') AS japanese, domain_ascii('Example.COM') AS plain;
-SELECT domain_unicode('xn--zzz.com') AS not_punycode, domain_unicode('xn--example-.com') AS nor_this;
+SELECT domain_unicode('xn--zz.com') AS not_punycode, domain_unicode('xn--example-.com') AS nor_this;
 -- What is wrong with a name
 SELECT name, domain_problem(name) AS problem FROM (VALUES
   ('example.com'), ('مثال.السعودية'), ('_dmarc.example.com'), (''), ('localhost'), ('a..com'), ('.com'), ('my shop.com'), ('-shop.com'),
-  ('shop!.com'), ('192.168.1.10'), ('xn--zzz.com'), (repeat('a', 64) || '.com'), (repeat('a', 63) || '.com'), (repeat('abcdefghi.', 26) || 'com')
+  ('shop!.com'), ('192.168.1.10'), ('xn--zz.com'), (repeat('a', 64) || '.com'), (repeat('a', 63) || '.com'), (repeat('abcdefghi.', 26) || 'com')
 ) AS names (name);
 SELECT domain_problem(NULL) IS NULL AS no_name;
 -- Arab countries
@@ -19,13 +20,14 @@ SELECT count(*) AS endings, count(DISTINCT country) AS countries, bool_and(domai
 FROM domain_arab_endings();
 -- In a table: a generated column, an index and a rule
 CREATE TABLE sites (
-  address text NOT NULL,
-  domain text GENERATED ALWAYS AS (domain_ascii(domain_from(address))) STORED,
-  CHECK (domain_problem(domain_from(address)) IS NULL)
+  address text NOT NULL CHECK (domain_from(address) IS NOT NULL),
+  domain text GENERATED ALWAYS AS (domain_ascii(domain_from(address))) STORED
 );
 CREATE INDEX sites_domain ON sites (domain_ascii(domain_from(address)));
 INSERT INTO sites SELECT 'https://shop' || n || '.example.com/' FROM generate_series(1, 5000) AS n;
 INSERT INTO sites VALUES ('http://www.مثال.com/عن-الشركة') RETURNING domain;
+\set VERBOSITY terse
+INSERT INTO sites VALUES ('http://localhost/');
 ANALYZE sites;
 EXPLAIN (COSTS OFF) SELECT * FROM sites WHERE domain_ascii(domain_from(address)) = 'xn--mgbh0fb.com';
 SELECT count(*) FROM sites WHERE domain_ascii(domain_from(address)) = domain_ascii('مثال.com');
